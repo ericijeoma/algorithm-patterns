@@ -1,14 +1,14 @@
-def pair_sum_sorted(nums: list[int],target:int) -> list[int]:
-    left = 0
-    right = len(nums) -1
+def pair_sum_sorted(nums: list[int], target:int) -> list[int]:
+    left = 0 #first pointer
+    right = len(nums) -1 # second pointer
 
     while left < right:
         sum = nums[left] + nums[right]
 
         if sum < target:
-            left += 1
+            left += 1 #move left
         elif sum > target:
-            right -= 1
+            right -= 1 #move right
         else:
             # print([left, right])
             return[left, right]

@@ -2,12 +2,12 @@
 
 > A hands-on record of learning algorithms, understanding patterns, and improving through consistent implementation.
 
-## What this repository is
+## About
 
 This repository documents my journey through algorithm patterns and problem-solving techniques.  
 I am reading **_Coding Interview Patterns: Nail Your Next Coding Interview_** by **Alex Xu** and **Shaun Gunawardane**, practicing each pattern, and writing code as I learn to track progress over time.
 
-## What I am doing here
+## Aims/Objectives
 
 - studying core algorithm patterns
 - implementing each one in code
@@ -15,7 +15,7 @@ I am reading **_Coding Interview Patterns: Nail Your Next Coding Interview_** by
 - reviewing and refining my solutions as I improve
 - building consistency through regular practice
 
-## My goal
+## Goal
 
 The goal is not just to solve problems, but to understand them deeply — how they work, when to use them, and how to write cleaner solutions with more confidence.
 
